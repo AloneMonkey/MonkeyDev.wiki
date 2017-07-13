@@ -20,4 +20,5 @@ Logos Tweak
 Command-line Tool
 MonkeyApp
 # 英文
-Installation
+
+* [Installation](https://github.com/AloneMonkey/MonkeyDev/wiki/Installation)
