@@ -56,16 +56,6 @@ Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dep
 
 `MonkeyApp`不拖入App或者ipa的情况下，会有一个默认的App，以供读者自己测试，样子大概是这个样子····
 
-对了，运行前，你要把`AntiAntiDebug.m`这个文件的
-
-```
-rebind_symbols((struct rebinding[1]){{"sysctl", my_sysctl, (void*)&orig_sysctl}},1);
-```
-
-这行代码注释去掉，因为Demo应用有反调试，但是`hooksysctl`这个在某些应用里会导致`_dyld_debugger_notification`这样的崩溃。
-
-em…… Demo就是这个样子:
-
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874626958.png)
 
 你可以自己修改`MonkeyAppDylib.m`里面的代码，这个是笔者针对`Demo`写的例子啦。。。。
