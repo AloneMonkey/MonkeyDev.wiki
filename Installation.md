@@ -9,7 +9,7 @@ ssh-keygen -t rsa -P ''
 ssh-copy-id -i /Users/username/.ssh/id_rsa root@ip
 ```
 
-#Installation
+# Installation
 
 select the Xcode to install:
 
