@@ -12,3 +12,12 @@ third-party application。
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170713-180657.png)
 
 let's start!!!
+
+# 中文
+安装准备
+CaptainHook Tweak
+Logos Tweak
+Command-line Tool
+MonkeyApp
+# 英文
+Installation
