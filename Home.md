@@ -13,6 +13,20 @@ third-party application。
 
 let's start!!!
 
+这是一个为越狱和非越狱开发人员准备的工具，主要包括四个模块:
+
+### Logos Tweak
+使用[theos](https://github.com/theos/theos/wiki/Installation)提供的`logify.pl`工具将`*.xm`文件转成`*.mm`文件进行编译，集成了`CydiaSubstrate`，可以使用`MSHookMessageEx`和`MSHookFunction`来`Hook` OC函数和指定地址。
+
+### CaptainHook Tweak
+使用[CaptainHook](https://github.com/rpetrich/CaptainHook/)提供的头文件进行OC 函数的Hook，以及属性的获取。
+
+### Command-line Tool
+可以直接创建运行于越狱设备的命令行工具
+
+### MonkeyApp
+这是一个支持非越狱设备调试、Reveal、Cycript等众多功能的模块，你可以不需要越狱手机，只需要准备一个砸壳后的ipa或者app文件即可，一步到位，自动集成。
+
 # 中文
 * [安装](https://github.com/AloneMonkey/MonkeyDev/wiki/%E5%AE%89%E8%A3%85)
 * CaptainHook Tweak
