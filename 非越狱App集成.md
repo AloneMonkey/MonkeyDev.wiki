@@ -29,9 +29,12 @@
 
 `put ipa or app here`这个文件不要删除。
 
-好了，还要做什么吗？ 不， 不用了。编译运行到非越狱手机。
+Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dependencies`增加需要注入的动态库即可。如下:
 
-打开电脑的`Reveal`，就可以看到界面了:
+![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170713-194938.png)
+
+
+然后编译运行，打开电脑的`Reveal`，就可以看到界面了:
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874140165.png)
 
@@ -114,7 +117,5 @@ emmm。。。。。
 
 不要把静态库拷贝到`/opt/MonkeyDev/frameworks`目录！！！！
 
-Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dependencies`增加需要注入的动态库即可。如下:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170713-194938.png)
 
