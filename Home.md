@@ -14,11 +14,12 @@ third-party application。
 let's start!!!
 
 # 中文
-安装准备
-CaptainHook Tweak
-Logos Tweak
-Command-line Tool
-MonkeyApp
+* [安装](https://github.com/AloneMonkey/MonkeyDev/wiki/%E5%AE%89%E8%A3%85)
+* CaptainHook Tweak
+* Logos Tweak
+* Command-line Tool
+* MonkeyApp
+
 # 英文
 
 * [Installation](https://github.com/AloneMonkey/MonkeyDev/wiki/Installation)
