@@ -29,10 +29,9 @@ let's start!!!
 
 # 中文
 * [安装](https://github.com/AloneMonkey/MonkeyDev/wiki/%E5%AE%89%E8%A3%85)
-* CaptainHook Tweak
-* Logos Tweak
-* Command-line Tool
-* MonkeyApp
+* [开始使用](https://github.com/AloneMonkey/MonkeyDev/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
+* [配置说明](https://github.com/AloneMonkey/MonkeyDev/wiki/%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
+* [非越狱App集成](https://github.com/AloneMonkey/MonkeyDev/wiki/%E9%9D%9E%E8%B6%8A%E7%8B%B1App%E9%9B%86%E6%88%90)
 
 # 英文
 
