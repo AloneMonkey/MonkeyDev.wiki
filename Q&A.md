@@ -24,3 +24,8 @@ rebind_symbols((struct rebinding[1]){{"sysctl", my_sysctl, (void*)&orig_sysctl}}
 Q: 本机有多个证书，签名出错
 
 A: 先在keychain里面删除其它证书，只保留一个证书
+
+### five
+Q: 安装Tweak后看不到Log输出。
+
+A: 设置`MonkeyDevInstallOnAnyBuild`为YES，然后按快捷键`Commonand + B`安装到手机，这种才是Debug模式，才能看到Log。
