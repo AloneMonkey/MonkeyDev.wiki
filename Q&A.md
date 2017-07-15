@@ -22,4 +22,5 @@ rebind_symbols((struct rebinding[1]){{"sysctl", my_sysctl, (void*)&orig_sysctl}}
 
 ### four
 Q: 本机有多个证书，签名出错
+
 A: 先在keychain里面删除其它证书，只保留一个证书
