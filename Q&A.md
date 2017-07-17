@@ -29,3 +29,10 @@ A: 先在keychain里面删除其它证书，只保留一个证书
 Q: 安装Tweak后看不到Log输出。
 
 A: 设置`MonkeyDevInstallOnAnyBuild`为YES，然后按快捷键`Commonand + B`安装到手机，这种才是Debug模式，才能看到Log。
+
+### six
+Q: 支持Bundle资源和storyboard吗？
+
+A: 当然支持！ 把你需要嵌入的Bundle资源和storyboard拷贝到这个目录就可以了哦~
+
+![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170717-163142.png)
