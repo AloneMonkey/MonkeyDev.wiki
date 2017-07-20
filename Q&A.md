@@ -36,3 +36,7 @@ Q: 支持Bundle资源和storyboard吗？
 A: 当然支持！ 把你需要嵌入的Bundle资源和storyboard拷贝到这个目录就可以了哦~
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170717-163142.png)
+
+### seven
+Q: CaptainHook Tweak项目安装出现错误 MS:Error: failure to check xxx.dylib
+A: 把过滤plist文件里面没有设置过滤项的参数删除(新版只会留一个bundle id的设置项)
