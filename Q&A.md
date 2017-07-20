@@ -45,7 +45,7 @@ A: 把过滤plist文件里面没有设置过滤项的参数删除(新版只会�
 ### eight
 Q: 加了自己的framework之后，出现Could not inspect the application package.
  
-A: 是不是把静态放在/opt/MonkeyDev/Frameworks/下面啦？   这里只能放动态库呢！  静态库自己随便放哪或者放/opt/MonkeyDev/Library哦！
+A: 是不是把静态放在/opt/MonkeyDev/Frameworks/下面啦？   这里只能放动态库呢！  静态库自己随便放哪或者放/opt/MonkeyDev/Librarys哦！
 
 怎么看是动态库还是静态库呢？
 
