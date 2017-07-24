@@ -89,7 +89,7 @@ CHConstructor{
 
 集成的`Reveal.framework`是最新版本的，所以你可能需要最新的`Reveal`，否则使用自己的`Reveal.framework`替换掉`/opt/MonkeyDev/frameworks`下面的`Reveal.framework`。
 
-`Cycript.framework`在`/opt/MonkeyDev/library`目录下面。
+`Cycript.framework`在`/opt/MonkeyDev/Librarys`目录下面。
 
 可以在如下位置删除掉默认集成的库:
 
@@ -99,13 +99,13 @@ CHConstructor{
 
 emmm。。。。。
 
-动态库的话，把你的`*.framework`文件拷贝到`/opt/MonkeyDev/frameworks`目录下面，然后在下图的位置add进去，emmm。。。。就可以了。
+动态库的话，把你的`*.framework`文件拷贝到`/opt/MonkeyDev/Frameworks`目录下面，然后在下图的位置add进去，emmm。。。。就可以了。
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874870474.png)
 
 静态库的话，直接增加到上面，指定`search path`就可以了，和正常开发没啥区别。。。
 
-不要把静态库拷贝到`/opt/MonkeyDev/frameworks`目录！！！！
+不要把静态库拷贝到`/opt/MonkeyDev/Frameworks`目录！！！！
 
 
 
