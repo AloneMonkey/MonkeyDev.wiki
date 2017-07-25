@@ -21,7 +21,11 @@ rebind_symbols((struct rebinding[1]){{"sysctl", my_sysctl, (void*)&orig_sysctl}}
 这行代码注释。
 
 ### four
-Q: 本机有多个证书，签名出错
+Q: 本机有多个证书，报错如下错误:
+
+```
+codesign...iPhone Developer: ambiguous(matches "iPhone Developr: xxxx@xxx.com" and "iPhone Developr: xxxx@xxx.com") in xxx login.keychain-db
+```
 
 A: 先在keychain里面删除其它证书，只保留一个证书，或者关闭auto signing，在build settings指定证书。
 
