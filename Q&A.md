@@ -1,5 +1,5 @@
 ### one
-Q: 一个工程放了一个应用后，再放另外一个应用，第一个应用的内容没有删除？
+Q: 一个工程放了一个应用后，再放另外一个应用，第一个应用的内容没有删除？(已解决)
 
 A: 同一个工程在放不同的应用，要先`Product - Clean`一下，快捷键是`Command + Shit + k`。
 
@@ -10,7 +10,7 @@ A: 先指定一下依赖，选择`Build Phases`，点击`Target Dependencies`增
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170713-194938.png)
 
 ### three
-Q: 运行出现`_dyld_debugger_notification`这样的崩溃
+Q: 运行出现`_dyld_debugger_notification`这样的崩溃(默认注释)
 
 A: 把`AntiAntiDebug.m`这个文件的
 
@@ -26,7 +26,7 @@ Q: 本机有多个证书，签名出错
 A: 先在keychain里面删除其它证书，只保留一个证书，或者关闭auto signing，在build settings指定证书。
 
 ### five
-Q: 安装Tweak后看不到Log输出。
+Q: 安装Tweak后看不到Log输出。(默认build安装)
 
 A: 设置`MonkeyDevInstallOnAnyBuild`为YES，然后按快捷键`Commonand + B`安装到手机，这种才是Debug模式，才能看到Log。
 
