@@ -54,3 +54,8 @@ A: 是不是把静态放在/opt/MonkeyDev/Frameworks/下面啦？   这里只能
 怎么看是动态库还是静态库呢？
 
 otool -hv xxxx(可执行文件)   动态库会显示DYLIB   静态库是显示一堆OBJECT
+
+### nine
+Q: 放入ipa之后，报错 process launch failed : Unspecified
+
+A: 没有砸壳！！！
