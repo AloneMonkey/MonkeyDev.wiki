@@ -8,7 +8,7 @@ target 'MonkeyPodDylib' do
      pod 'FLEX'
 end
 ```
-然后执行`Pod install`。
+这里的Target要设置为动态库而不是App，然后执行`Pod install`。
 
 # 编译参数修改
 
