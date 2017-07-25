@@ -16,7 +16,7 @@ end
 2. 如果你拖入的应用砸壳的架构和安装设置架构不一致的话，比如只砸了armv7的架构，但是要安装到64位的机器，就需要把pod进来的所有有源码的库的`Build Settings`下`Build Active Architecture Only` Debug改成No，包括`Pods-xxxxDylib`这个Target。
 
 # 运行效果
-<p align="center"><img width="500px" height="500px" src="http://7xtdl4.com1.z0.glb.clouddn.com/script_1500909967471.png"/><p>
+<p align="center"><img width="300px" height="600px" src="http://7xtdl4.com1.z0.glb.clouddn.com/script_1500909967471.png"/><p>
 
 # 非越狱插件Pod化
 既然支持Pod，当然也支持将自己的插件传到Pod上，然后通过pod安装，简直就是一个非越狱平台的插件商店啊！！！
@@ -44,7 +44,7 @@ CHConstructor{
 
 因为`MonkeyDevPod`这个库也是修改屏幕显示的返回字符串为`MonkeyDevPod`，运行即可看到效果。
 
-<p align="center"><img width="500px" height="500px" src="http://7xtdl4.com1.z0.glb.clouddn.com/script_1501002055117.png"/><p>
+<p align="center"><img width="300px" height="600px" src="http://7xtdl4.com1.z0.glb.clouddn.com/script_1501002055117.png"/><p>
 
 
 
