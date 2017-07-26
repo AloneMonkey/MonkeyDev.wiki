@@ -31,7 +31,7 @@ target 'MonkeyPodDylib' do
 end
 ```
 
-然后安装，修改Pods-MonkeyPodDylib的`Build Settings`下`Build Active Architecture Only` Debug改成Yes。
+然后安装，修改Pods-MonkeyPodDylib的`Build Settings`下`Build Active Architecture Only` Debug改成No。
 
 注释`MonkeyPodDylib.m`文件的:
 
