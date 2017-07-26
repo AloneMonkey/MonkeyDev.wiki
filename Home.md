@@ -25,7 +25,7 @@ let's start!!!
 可以直接创建运行于越狱设备的命令行工具
 
 ### MonkeyApp
-这是一个支持非越狱设备调试、Reveal、Cycript等众多功能的模块，你可以不需要越狱手机，只需要准备一个砸壳后的ipa或者app文件即可，一步到位，自动集成。
+这是自动给第三方应用集成Reveal、Cycript和注入dylib的模块，支持调试dylib和第三方应用，支持Pod给第三放应用集成SDK，只需要准备一个砸壳后的ipa或者app文件即可。
 
 # 中文
 * [安装](https://github.com/AloneMonkey/MonkeyDev/wiki/%E5%AE%89%E8%A3%85)
