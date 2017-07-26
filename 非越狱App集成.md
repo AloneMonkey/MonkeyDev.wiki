@@ -38,7 +38,7 @@ Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dep
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874140165.png)
 
-`Cycript`查看界面也没有问题:
+从[Cycript](http://www.cycript.org/)下载SDK，然后进去SDK目录运行如下命令，`Cycript`查看界面也没有问题:
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874354169.png)
 
