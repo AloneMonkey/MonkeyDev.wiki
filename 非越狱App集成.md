@@ -1,6 +1,6 @@
 ## 准备好砸壳的ipa或者app
 
-第一步是准备好砸壳的ipa或者app，可以从第三方应用市场或者[iphonecake](http://www.iphonecake.com)去下一个。
+第一步是准备好砸壳的ipa或者app，可以从某助手下载越狱应用。
 
 ## 创建MonkeyApp项目
 
