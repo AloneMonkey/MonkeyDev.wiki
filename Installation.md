@@ -1,7 +1,15 @@
 # Prerequisites
 
 * Install the latest [theos](https://github.com/theos/theos/wiki/Installation)
+
+```
+git clone --recursive https://github.com/theos/theos.git /opt/theos
+```
 * brew install ldid
+
+```
+brew install ldid
+```
 * SSH to jailbroken device without password(Skip this step，if you dont have a jailbroken device)
 
 ```
