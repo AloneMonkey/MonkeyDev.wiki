@@ -10,6 +10,17 @@ end
 ```
 这里的Target要设置为动态库而不是App，然后执行`Pod install`。
 
+也可以使用笔者私有CocoaPods:
+
+```
+source 'https://github.com/AloneMonkey/MonkeyDevSpecs.git'
+
+target 'MonkeyPodDylib' do
+     pod 'FLEX'
+     pod 'MonkeyDevPod', '2.0.0'
+end
+```
+
 # 编译参数修改
 1. 如果你拖入的应用同时包含armv7和arm64架构，或者包含的架构和安装设备的架构一致。那么只需要将Target为动态库的`Build Settings`下`Build Active Architecture Only` Debug改成Yes。
 
