@@ -38,3 +38,4 @@ let's start!!!
 # 英文
 
 * [Installation](https://github.com/AloneMonkey/MonkeyDev/wiki/Installation)
+* [Quick start](https://github.com/AloneMonkey/MonkeyDev/wiki/Quick-start)
