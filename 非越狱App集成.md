@@ -31,7 +31,7 @@
 
 Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dependencies`增加需要注入的动态库即可。如下:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170713-194938.png)
+![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170726-142910.png)
 
 然后编译运行，打开电脑的`Reveal`，就可以看到界面了:
 
