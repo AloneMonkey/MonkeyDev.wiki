@@ -82,6 +82,21 @@ CHConstructor{
 }
 ```
 
+## class-dump
+工程已集成class-dump导出可执行文件OC头文件的功能，可在build settings最下面开启该功能。
+
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1501338682847.png)
+
+开启后build会自动进行class-dump的操作，然后会在项目的目录下生成一个头文件的文件夹:
+
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1501338850485.png)
+
+## restore-symbol
+一般应用发布后调试堆栈是没有符号信息的，由于OC语言的特性，需要保存类名和方法名，所以可以根据具体方法的地址填写到符号表中还原符号表。
+具体可以阅读文章 [iOS符号表恢复&逆向支付宝](http://blog.imjun.net/posts/restore-symbol-of-iOS-app/)
+
+开启该功能的方式和class-dump一样。
+
 ## 默认集成的库
 
 本工具会默认集成`Reveal.framework`和`Cycript.framework`,em…..
