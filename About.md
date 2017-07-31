@@ -1,6 +1,6 @@
 微博: 
 
-*[Alone_Monkey](http://weibo.com/xiaoqing28)
+* [Alone_Monkey](http://weibo.com/xiaoqing28)
 
 博客: 
 
