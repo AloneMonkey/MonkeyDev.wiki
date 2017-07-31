@@ -121,5 +121,6 @@ emmm。。。。。
 
 不要把静态库拷贝到`/opt/MonkeyDev/Frameworks`目录！！！！
 
-
+## 生成IPA
+运行之后在源代码的LatestBuild目录双击createIPA.command即可生成IPA文件。
 
