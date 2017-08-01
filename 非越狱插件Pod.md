@@ -169,4 +169,22 @@ Pod installation complete! There is 1 dependency from the Podfile and 1 total po
 
 ![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1501594823649.png)
 
-玩的开心！
+## MonkeyApp和MonkeyPod结合使用
+
+如果我想要边写pod边开发插件可不可以呢？ 答案是当然可以！ MonkeyApp和MonkeyPod完美结合！
+
+首先新建一个MonkeyApp工程，然后新建一个MonkeyPod工程，然后把MonkeyPod工程拖到MonkeyApp工程，如图:
+
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1501599620053.png)
+
+然后找到MonkeyApp的Target增加依赖，并Embed Librarys里面增加MonkeyPod:
+
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1501599713451.png)
+
+最后在MonkeyApp的动态库里面链接MonkeyPod:
+
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1501599769928.png)
+
+运行就可以将MonkeyPod注入到MonkeyApp边写Pod边写插件！！！
+
+玩的开心~
