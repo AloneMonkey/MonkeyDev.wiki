@@ -9,6 +9,8 @@ Q: 编译提示找不到到libxxxDylib.dylib
 A: 先指定一下依赖，选择`Build Phases`，点击`Target Dependencies`增加需要注入的动态库即可。如下:
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170726-142910.png)
 
+如果已加依赖，切换到动态库单独编译，应该是有错误没解决的。
+
 ### three
 Q: 运行出现`_dyld_debugger_notification`这样的崩溃(默认注释)
 
