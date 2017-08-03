@@ -192,3 +192,6 @@ Pod installation complete! There is 1 dependency from the Podfile and 1 total po
 运行就可以将MonkeyPod注入到MonkeyApp边写Pod边写插件！！！
 
 玩的开心~
+
+## 欢迎大家往我的私有CocoaPods仓库提交自己非越狱插件哦~~  
+## https://github.com/AloneMonkey/MonkeyDevSpecs
