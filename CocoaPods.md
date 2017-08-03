@@ -56,7 +56,6 @@ CHConstructor{
 <p align="center"><img width="300px" height="600px" src="http://7xtdl4.com1.z0.glb.clouddn.com/script_1501002055117.png"/><p>
 
 
-### 欢迎大家往我的私有CocoaPods仓库提交自己非越狱插件哦~~  
-### https://github.com/AloneMonkey/MonkeyDevSpecs
-### https://github.com/AloneMonkey/MonkeyDevPod
+## 欢迎大家往我的私有CocoaPods仓库提交自己非越狱插件哦~~  
+## https://github.com/AloneMonkey/MonkeyDevSpecs
 
