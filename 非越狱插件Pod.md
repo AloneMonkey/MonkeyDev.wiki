@@ -104,7 +104,7 @@ end
 
 然后需要增加的私有Pod:
 
-> 先fork我的私有CocoaPods，然后下面的https://github.com/AloneMonkey/MonkeyDevSpecs.git换成你fork的链接，最后提交成功后再向我的私有CocoaPods提pull request！！！
+> 先fork我的私有CocoaPods，然后下面的https://github.com/AloneMonkey/MonkeyDevSpecs.git 换成你fork的链接，最后提交成功后再向我的私有CocoaPods提pull request！！！
 
 ```
 ➜  MonkeyPod git:(master) ✗ pod repo add MonkeyDevSpecs https://github.com/AloneMonkey/MonkeyDevSpecs.git
@@ -135,6 +135,8 @@ Pushing the `MonkeyDevSpecs' repo
 To https://github.com/AloneMonkey/MonkeyDevSpecs.git
    d2cc68b..1f8d101  master -> master
 ```
+
+提交成功后，往MonkeyDevSpecs提交pull request，pull request通过后然后继续下一步。
 
 ## 集成Pod
 pod推送成功后就能够通过pod集成非越狱插件了，新建一个MonkeyApp工程，然后新建一个Podfile文件，内容如下:
