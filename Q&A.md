@@ -61,3 +61,8 @@ otool -hv xxxx(可执行文件)   动态库会显示DYLIB   静态库是显示�
 Q: 放入ipa之后，报错 process launch failed : Unspecified
 
 A: 没有砸壳！！！或者你砸的是armv7的，运行在64bit的设备，可以通过lipo xxx -thin armv7 -output xxx_armv7瘦身！
+
+### ten
+Q: 集成pod后运行提示: No code signature found!
+
+A: 尝试给集成的pod选择一下自动签名试试，都要同一证书。
