@@ -53,6 +53,10 @@ Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dep
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499876622854.png)
 
+`MonkeyAppDylib.xm`文件也支持动态调试，在文件左侧点击下断点即可，由于后缀Xcode不识别，下的断点不会显示出来，但是断点是生效的！效果如下:
+
+![](http://7xtdl4.com1.z0.glb.clouddn.com/11881502439007_.jpg)
+
 ## Demo App
 
 `MonkeyApp`不拖入App或者ipa的情况下，会有一个默认的App，以供读者自己测试，样子大概是这个样子····
