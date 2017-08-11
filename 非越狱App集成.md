@@ -6,15 +6,17 @@
 
 点击`File - New - Project...`创建iOS项目，选择`MonkeyApp`。
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499873384414.png)
+![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170811-162050.png)
 
 创建完成之后，你会得到一个这样的工程:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499873471085.png)
+![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170811-162125.png)
 
 这里我创建的项目名字就是`MonkeyApp`，所以下面对应的都是`MonkeyApp`，你自己创建的由你的项目名字而定!
 
 `MonkeyAppDylib`这个是将被注入目标App的动态库，你自己要hook的代码可以在`MonkeyAppDylib.m`文件里面写，我在里面写了一些Demo代码，支持OC runtime的HOOK，C函数的fishhook。
+
+还支持theos logtweak的写法！ 直接写在`MonkeyAppDylib.xm`文件文件即可。
 
 `AntiAntiDebug`这个里面是反反调试的代码。
 
