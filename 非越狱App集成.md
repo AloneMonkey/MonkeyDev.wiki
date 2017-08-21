@@ -127,6 +127,12 @@ emmm。。。。。
 
 不要把静态库拷贝到`/opt/MonkeyDev/Frameworks`目录！！！！
 
+## 增加资源
+
+把你需要嵌入的Bundle资源和storyboard拷贝到这个目录就可以了哦~
+
+![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170717-163142.png)
+
 ## 生成IPA
 运行之后在源代码的LatestBuild目录双击createIPA.command即可生成IPA文件。
 
