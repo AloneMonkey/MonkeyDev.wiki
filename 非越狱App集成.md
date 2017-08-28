@@ -63,7 +63,7 @@ Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dep
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874626958.png)
 
-你可以自己修改`MonkeyAppDylib.m`里面的代码，这个是笔者针对`Demo`写的例子啦。。。。
+你可以自己修改`MonkeyAppDylib.m`里面的代码，这个是笔者针对`Demo`写的例子啦，另外注意的是MonkeyApp里面都是ARC，所以网上很多MRC的写法是有问题的，多多参考笔者的例子: https://github.com/AloneMonkey/WeChatPod
 
 ```
 CHDeclareClass(CustomViewController)
