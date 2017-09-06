@@ -133,6 +133,10 @@ emmm。。。。。
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170717-163142.png)
 
+upadte: 更新增加资源方式，直接往MonkeyApp里面增加资源即可，比如新建test.plist文件选择MonkeyApp的Target，保证要增加的资源在如下列表中:
+
+![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170906-140842.png)
+
 ## 生成IPA
 运行之后在源代码的LatestBuild目录双击createIPA.command即可生成IPA文件。
 
