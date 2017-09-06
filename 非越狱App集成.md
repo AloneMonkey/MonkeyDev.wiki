@@ -103,6 +103,17 @@ CHConstructor{
 
 开启该功能的方式和class-dump一样。
 
+## 方法跟踪日志
+
+增加对方法跟踪的日志打印，代替烦人的logify.pl，只需配置一下即可，在新建项目中找到MethodTraceConfig.plist，配置项目如下:
+
+* ENABLE_METHODTRACE: 设置为YES开启方法跟踪，默认为NO。
+* TARGET_CLASS_LIST: 设置需要跟踪的类或指定的方法，如果是对整个类进行跟踪只用写类名，对类里面特定的方法需要在加一个Array数组加上方法名，参考默认的写法。
+
+![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170906-141512.png)
+
+主要代码来自qhd的[ANYMethodLog](https://github.com/qhd/ANYMethodLog)。
+
 ## 默认集成的库
 
 本工具会默认集成`Reveal.framework`和`Cycript.framework`,em…..
