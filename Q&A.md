@@ -66,3 +66,8 @@ A: 没有砸壳！！！或者你砸的是armv7的，运行在64bit的设备，�
 Q: 集成pod后运行提示: No code signature found!
 
 A: 尝试给集成的pod选择一下自动签名试试，都要同一证书。
+
+### eleven
+Q: 运行后出现dyld: Library not loaded: xxxx  mremap_encrypted() => -1 , errorno=1。
+
+A: framwork没有砸壳，使用https://github.com/AloneMonkey/dumpdecrypted 给framwork砸壳。
