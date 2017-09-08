@@ -53,7 +53,7 @@ Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dep
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499876622854.png)
 
-`MonkeyAppDylib.xm`文件也支持动态调试，在文件左侧点击下断点即可，第一次由于后缀Xcode不识别，下的断点不会显示出来，但是断点是生效的！在右侧将文件类型改成Object C++ 重新打开文件就行了！效果如下:
+`MonkeyAppDylib.xm`文件也支持动态调试，在文件左侧点击下断点即可，第一次由于后缀Xcode不识别，下的断点不会显示出来，但是断点是生效的！在右侧将文件类型改成Object C++ 重新打开文件或重启Xcode，效果如下:
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170811-163403.png)
 
