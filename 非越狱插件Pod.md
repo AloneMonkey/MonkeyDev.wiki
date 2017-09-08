@@ -26,18 +26,22 @@ end
 可以将你通过CaptainHook编写代码直接拷贝过来即可，其中有一个"xxxx.podspec"的文件就是用来上传CocoaPods的，右键点击显示在Finder，然后使用终端定位到"xxxx.podspec"文件的目录，输入`pod lib lint`进行本地验证。
 
 ```
-➜  MonkeyPod pod lib lint --allow-warnings
+➜  MonkeyPod pod lib lint --sources='https://github.com/AloneMonkey/MonkeyDevSpecs' --allow-warnings
 
  -> MonkeyPod (1.0.0)
-    - WARN  | xcodebuild:  /Users/monkey/Documents/MacReverse/MonkeyDev/MonkeyPod/MonkeyPod/MonkeyPod.m:17:1: warning: undeclared selector 'getMyName' [-Wundeclared-selector]
-    - NOTE  | xcodebuild:  <scratch space>:4:1: note: expanded from here
-    - NOTE  | xcodebuild:  <scratch space>:6:1: note: expanded from here
+    - WARN  | xcodebuild:  /Users/alonemonkey/Desktop/MonkeyPod/MonkeyPod/MonkeyPod.m:17:1: warning: undeclared selector 'getMyName' [-Wundeclared-selector]
+    - NOTE  | xcodebuild:  <scratch space>:3:1: note: expanded from here
+    - NOTE  | xcodebuild:  <scratch space>:5:1: note: expanded from here
 
 MonkeyPod passed validation.
 
-[!] Unable to read the license file `/Users/monkey/Documents/MacReverse/MonkeyDev/MonkeyPod/MonkeyPod/LICENSE` for the spec `MonkeyPod (1.0.0)`
+[!] Unable to read the license file `/private/var/folders/7q/dxk4jpyn59x40lt6p998dkg40000gn/T/CocoaPods-Lint-20170908-29497-1ys2vxr-MonkeyPod/Pods/CaptainHook/LICENSE` for the spec `CaptainHook (2.0.0)`
 
-[!] Unable to read the license file `/Users/monkey/Documents/MacReverse/MonkeyDev/MonkeyPod/MonkeyPod/LICENSE` for the spec `MonkeyPod (1.0.0)`
+[!] Unable to read the license file `/Users/alonemonkey/Desktop/MonkeyPod/MonkeyPod/LICENSE` for the spec `MonkeyPod (1.0.0)`
+
+[!] Unable to read the license file `/private/var/folders/7q/dxk4jpyn59x40lt6p998dkg40000gn/T/CocoaPods-Lint-20170908-29497-1ys2vxr-MonkeyPod/Pods/CaptainHook/LICENSE` for the spec `CaptainHook (2.0.0)`
+
+[!] Unable to read the license file `/Users/alonemonkey/Desktop/MonkeyPod/MonkeyPod/LICENSE` for the spec `MonkeyPod (1.0.0)`
 ```
 验证成功。
 
@@ -112,6 +116,7 @@ Pod::Spec.new do |spec|
   spec.source_files     = "MonkeyPod/**/*.{h,m}"        #本地验证这里填  "**/*"  表示当前目录以及子目录的所有文件   如果发布到MonkeyPodSpec需要填写git clone下来的对应的路径
   spec.public_header_files = "MonkeyPod/MonkeyPod.h"        #需要对外导出的头文件  此处为本地验证
   spec.requires_arc     = true                                       #ARC
+  spec.dependency 'CaptainHook'                                      #由于多个pod导致CaptainHook.h找不到，单独依赖CaptainHook
   spec.pod_target_xcconfig = { "ONLY_ACTIVE_ARCH" => "No" }          #这个必须有，不要修改
 end
 ```
