@@ -150,7 +150,7 @@ emmm。。。。。
 
 ![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1505924661079.png)
 
-DONE!!!
+启动日志有: `Frida: Listening on 127.0.0.1 TCP port 27042` 就是集成成功。
 
 ## 增加资源
 
