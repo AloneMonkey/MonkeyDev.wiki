@@ -142,7 +142,7 @@ emmm。。。。。
 
 由于Frida的动态库太大了就没有默认集成在MonkeyDev，但是自己集成起来也是非常简单的就两步:
 
-1. 从https://build.frida.re/frida/ios/lib/FridaGadget.dylib下载动态库增加到App最后的Copy Files里面:
+1. 从[FridaGadget.dylib](https://build.frida.re/frida/ios/lib/FridaGadget.dylib)下载动态库增加到App最后的Copy Files里面:
 
 ![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1505924584169.png)
 
