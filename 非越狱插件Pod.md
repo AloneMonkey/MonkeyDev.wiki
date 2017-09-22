@@ -9,20 +9,6 @@ MonkeyDev本身提供了创建Pod的项目，点击"File -> New -> Project"，�
 
 ![image](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170908-203650.png)
 
-由于之前自带CaptainHook.h的方式会导致多个Pod一起用的时候出错头文件找不到的问题，所以现在把CaptainHook.h单独弄成了一个pod，所以开始编写插件之前先通过pod导入CaptainHook.h。
-
-新建Podfile，然后`pod install`
-
-```
-source 'https://github.com/AloneMonkey/MonkeyDevSpecs.git'  
-
-use_frameworks!						
-
-target 'MonkeyPod' do			
-     pod 'CaptainHook'     			
-end
-```
-
 可以将你通过CaptainHook编写代码直接拷贝过来即可，其中有一个"xxxx.podspec"的文件就是用来上传CocoaPods的，右键点击显示在Finder，然后使用终端定位到"xxxx.podspec"文件的目录，输入`pod lib lint`进行本地验证。
 
 ```
