@@ -4,6 +4,8 @@ MonkeyApp本身是支持CocoaPods集成第三方库的，但是可能有一些�
 在MonkeyApp项目，这里假设项目名是`MonkeyPod`,在目录下新建文件`Podfile`写入内容:
 
 ```
+use_frameworks!	
+
 target 'MonkeyPodDylib' do
      pod 'FLEX'
 end
@@ -14,6 +16,8 @@ end
 
 ```
 source 'https://github.com/AloneMonkey/MonkeyDevSpecs.git'
+
+use_frameworks!	
 
 target 'MonkeyPodDylib' do
      pod 'FLEX'
@@ -36,6 +40,8 @@ end
 
 ```
 source 'https://github.com/AloneMonkey/MonkeyDevSpecs.git'
+
+use_frameworks!	
 
 target 'MonkeyPodDylib' do
 	pod 'MonkeyDevPod'
