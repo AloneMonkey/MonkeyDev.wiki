@@ -58,7 +58,7 @@ A: 是不是把静态放在/opt/MonkeyDev/Frameworks/下面啦？   这里只能
 otool -hv xxxx(可执行文件)   动态库会显示DYLIB   静态库是显示一堆OBJECT
 
 ### nine
-Q: 放入ipa之后，报错 process launch failed : Unspecified
+Q: 放入ipa之后，报错 process launch failed : Unspecified/Disabled/xxx
 
 A: 没有砸壳！！！或者你砸的是armv7的，运行在64bit的设备，可以通过lipo xxx -thin armv7 -output xxx_armv7瘦身！
 
