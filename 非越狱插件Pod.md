@@ -1,5 +1,7 @@
 本节主要介绍如何将自己的非越狱插件传到CocoaPods，然后通过Pod一键安装！
 
+**注意: 自己开发Pod的时候，文件命名都带上前缀，防止多个pod出现同一个头文件的情况！**
+
 ## 创建工程
 MonkeyDev本身提供了创建Pod的项目，点击"File -> New -> Project"，在iOS的最下面选择MonkeyPod创建新的项目如下:
 
