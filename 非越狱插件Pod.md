@@ -53,8 +53,6 @@ Initialized empty Git repository in /Users/monkey/Documents/MacReverse/MonkeyDev
  create mode 100644 MonkeyPod/MonkeyPod.m
  create mode 100644 MonkeyPod/MonkeyPod.podspec
 ➜  MonkeyPod git:(master) git remote add origin https://github.com/AloneMonkey/MonkeyPod.git
-➜  MonkeyPod git:(master)  git branch --set-upstream-to=origin/master master
-Branch master set up to track remote branch master from origin.
 ➜  MonkeyPod git:(master) git pull origin master --allow-unrelated-histories
 From https://github.com/AloneMonkey/MonkeyPod
  * branch            master     -> FETCH_HEAD
