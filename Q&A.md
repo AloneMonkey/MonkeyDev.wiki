@@ -88,3 +88,8 @@ A: 先关闭系统的SIP，然后运行如下命令，把原来引用的位置�
 sudo mkdir -p /System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/
 sudo ln -s /System/Library/Frameworks/Ruby.framework/Versions/2.3/usr/lib/libruby.2.3.0.dylib /System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/libruby.2.0.0.dylib
 ```
+
+or
+
+1. brew install ruby@2.0
+2. 把/usr/local/Cellar/ruby@2.0/2.0.0-p648_2/lib/libruby.2.0.0.dylib拷贝到Cycript.lib目录下
