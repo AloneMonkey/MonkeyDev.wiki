@@ -71,3 +71,20 @@ A: 尝试给集成的pod选择一下自动签名试试，都要同一证书。
 Q: 运行后出现dyld: Library not loaded: xxxx  mremap_encrypted() => -1 , errorno=1。
 
 A: framwork没有砸壳，使用https://github.com/AloneMonkey/dumpdecrypted 给framwork砸壳。
+
+### twelve
+Q: 10.13系统下用cycript报错:
+
+```
+dyld: Library not loaded: /System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/libruby.2.0.0.dylib
+Referenced from: /Users/Jveryl/Desktop/Crash/cycript_0/Cycript.lib/cycript-apl
+Reason: image not found
+Abort trap: 6
+```
+
+A: 先关闭系统的SIP，然后运行如下命令，把原来引用的位置创建符号链接到现在新版本的位置:
+
+```
+sudo mkdir -p /System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/
+sudo ln -s /System/Library/Frameworks/Ruby.framework/Versions/2.3/usr/lib/libruby.2.3.0.dylib /System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/libruby.2.0.0.dylib
+```
