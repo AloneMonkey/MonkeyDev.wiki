@@ -164,6 +164,12 @@ upadte: 更新增加资源方式，直接往MonkeyApp里面增加资源即可，
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170906-140842.png)
 
+## 更改名字和bundleid
+
+如果需要更改重签应用的显示名字和bundle id可以设置在Xcode设备即可，想使用原来的bundle id进行重签，bundle id填写aaa即可。
+
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1516102997766.png)
+
 ## 生成IPA
 运行之后在源代码的LatestBuild目录双击createIPA.command即可生成IPA文件。
 
