@@ -5,6 +5,6 @@
 * [CocoaPods](https://github.com/AloneMonkey/MonkeyDev/wiki/CocoaPods)
 * [非越狱插件Pod](https://github.com/AloneMonkey/MonkeyDev/wiki/%E9%9D%9E%E8%B6%8A%E7%8B%B1%E6%8F%92%E4%BB%B6Pod)
 * [Mac插件](https://github.com/AloneMonkey/MonkeyDev/wiki/Mac%E5%BA%94%E7%94%A8%E6%8F%92%E4%BB%B6)
-* [越狱插件调试](https://github.com/AloneMonkey/MonkeyDev/wiki/%E8%B6%8A%E7%8B%B1%E6%8F%92%E4%BB%B6%E8%B0%83%E8%AF%95)
+* [越狱插件Xcode调试](https://github.com/AloneMonkey/MonkeyDev/wiki/%E8%B6%8A%E7%8B%B1%E6%8F%92%E4%BB%B6Xcode%E8%B0%83%E8%AF%95)
 * [更新日志](https://github.com/AloneMonkey/MonkeyDev/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
 * [Q & A](https://github.com/AloneMonkey/MonkeyDev/wiki/Q&A)
