@@ -51,7 +51,7 @@ Initialized empty Git repository in /Users/monkey/Documents/MacReverse/MonkeyDev
  create mode 100644 MonkeyPod/Info.plist
  create mode 100644 MonkeyPod/MonkeyPod.h
  create mode 100644 MonkeyPod/MonkeyPod.m
- create mode 100644 MonkeyPod/MonkeyPod.podspec
+ create mode 100644 MonkeyPod.podspec
 ➜  MonkeyPod git:(master) git remote add origin https://github.com/AloneMonkey/MonkeyPod.git
 ➜  MonkeyPod git:(master) git pull origin master --allow-unrelated-histories
 From https://github.com/AloneMonkey/MonkeyPod
