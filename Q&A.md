@@ -103,8 +103,7 @@ A: Hook 修改 accessGroup 即可:
 CHDeclareClass(KeychainItemWrapper)
 
 CHOptimizedMethod2(self, id, KeychainItemWrapper,initWithIdentifier,NSString*,identifier,accessGroup,NSString*,accessGroup){
-    accessGroup = [NSString stringWithFormat:@"%@.%@", @"这里填证书组织单位", [[NSBundle mainBundle] bundleIdentifier]];
-    return CHSuper2(KeychainItemWrapper, initWithIdentifier, identifier, accessGroup, accessGroup);
+    return CHSuper2(KeychainItemWrapper, initWithIdentifier, identifier, accessGroup, nil);
 }
 
 CHConstructor{
