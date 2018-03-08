@@ -93,3 +93,22 @@ or
 
 1. brew install ruby@2.0
 2. 把/usr/local/Cellar/ruby@2.0/2.0.0-p648_2/lib/libruby.2.0.0.dylib拷贝到Cycript.lib目录下
+
+### thirteen
+Q: 重签后因为证书不一样，导致keychain保存出错，`Couldn't add the Keychain Item.`
+
+A: Hook 修改 accessGroup 即可:
+
+```
+CHDeclareClass(KeychainItemWrapper)
+
+CHOptimizedMethod2(self, id, KeychainItemWrapper,initWithIdentifier,NSString*,identifier,accessGroup,NSString*,accessGroup){
+    accessGroup = [NSString stringWithFormat:@"%@.%@", @"这里填证书组织单位", [[NSBundle mainBundle] bundleIdentifier]];
+    return CHSuper2(KeychainItemWrapper, initWithIdentifier, identifier, accessGroup, accessGroup);
+}
+
+CHConstructor{
+    CHLoadLateClass(KeychainItemWrapper);
+    CHClassHook2(KeychainItemWrapper, initWithIdentifier, accessGroup);
+}
+```
