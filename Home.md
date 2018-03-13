@@ -1,13 +1,13 @@
-Welcome to the MonkeyDev wiki!
+### Welcome to the MonkeyDev wiki!
 
-A Tool for Jailbreak and Non-jailbreak developer。
+This is a Tool for Jailbreak and Non-jailbreak developer.
 
-if you have a jailbreak device, you can use it write a CaptainHook Tweak、Logos Tweak or Command-line Tool。
+If you have a jailbreak device, you can use it to write a `CaptainHook Tweak`、`Logos Tweak` or `Command-line Tool`。
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170713-180349.png)
 
-but if you don't have a jailbreak device, dont worry~  you can create a MonkeyApp project debug and hook 
-third-party application。
+If you don't have a jailbreak device, you can create a `MonkeyApp` project to debug and hook 
+third-party application.
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170713-180657.png)
 
@@ -19,7 +19,7 @@ let's start!!!
 使用[theos](https://github.com/theos/theos/wiki/Installation)提供的`logify.pl`工具将`*.xm`文件转成`*.mm`文件进行编译，集成了`CydiaSubstrate`，可以使用`MSHookMessageEx`和`MSHookFunction`来`Hook` OC函数和指定地址。
 
 ### CaptainHook Tweak
-使用[CaptainHook](https://github.com/rpetrich/CaptainHook/)提供的头文件进行OC 函数的Hook，以及属性的获取。
+使用[CaptainHook](https://github.com/rpetrich/CaptainHook/)提供的头文件进行OC 函数的Hook以及属性的获取。
 
 ### Command-line Tool
 可以直接创建运行于越狱设备的命令行工具
