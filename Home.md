@@ -7,9 +7,9 @@ If you have a jailbreak device, you can use it to write a `CaptainHook Tweak`、
 If you don't have a jailbreak device, you can create a `MonkeyApp` project to debug and hook 
 third-party application.
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520948175871.png)
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520948223728.png)
 
-let's start!!!
+Let's start!!!
 
 这是一个为越狱和非越狱开发人员准备的工具，主要包括四个模块:
 
