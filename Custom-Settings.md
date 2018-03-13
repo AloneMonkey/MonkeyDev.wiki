@@ -11,3 +11,15 @@
 |MonkeyDevkillProcessOnInstall|after the Debian package has been built and installed, kill target process, default:respring the device.|
 |MonkeyDevPath|Do not change this. This is the path to MonkeyDev which is used by other build settings.|
 |MonkeyDevTheosPath|the path to theos installed|
+
+
+default value:
+ip: `localhost`
+port: `22`
+
+The Bash profile file also can export variable, `~/.zshrc` or ` ~/.bash_profile` or others.
+
+```
+export MonkeyDevDeviceIP=
+export MonkeyDevDevicePort=
+```
