@@ -17,6 +17,12 @@ ssh-keygen -t rsa -P ''
 ssh-copy-id -i /Users/username/.ssh/id_rsa root@ip
 ```
 
+or install `sshpass`:
+
+```
+brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb
+```
+
 # Installation
 
 select the Xcode to install:
@@ -33,7 +39,17 @@ xcode-select -p
 
 install:
 ```
-git clone https://github.com/AloneMonkey/MonkeyDev.git
-cd MonkeyDev/bin
-sudo ./md-install
+sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/AloneMonkey/MonkeyDev/master/bin/md-install)"
 ```
+
+uninstall:
+```
+sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/AloneMonkey/MonkeyDev/master/bin/md-uninstall)"
+```
+
+update:
+```
+sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/AloneMonkey/MonkeyDev/master/bin/md-update)"
+```
+
+Restart Xcode after installed/updated.
