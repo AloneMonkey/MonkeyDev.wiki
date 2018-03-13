@@ -17,7 +17,7 @@ Build Settings:
 
 ![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520949131335.png)
 
-see:[配置说明](https://github.com/AloneMonkey/MonkeyDev/wiki/配置说明)
+see:[Custom-Settings](https://github.com/AloneMonkey/MonkeyDev/wiki/Custom-Settings)
 
 Compile: 
 
