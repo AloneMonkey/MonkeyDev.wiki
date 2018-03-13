@@ -4,12 +4,10 @@ This is a Tool for Jailbreak and Non-jailbreak developer.
 
 If you have a jailbreak device, you can use it to write a `CaptainHook Tweak`、`Logos Tweak` or `Command-line Tool`。
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170713-180349.png)
-
 If you don't have a jailbreak device, you can create a `MonkeyApp` project to debug and hook 
 third-party application.
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170713-180657.png)
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520948175871.png)
 
 let's start!!!
 
