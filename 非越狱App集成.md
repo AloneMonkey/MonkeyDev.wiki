@@ -1,6 +1,6 @@
 **选真机编译运行！**
 
-## 准备好砸壳的ipa或者app
+## 准备好砸壳的ipa或者app(在越狱设备可以不用)
 
 第一步是准备好砸壳的ipa或者app，可以从某助手下载越狱应用(下载的也有没砸壳的QAQ)。
 
@@ -8,11 +8,17 @@
 
 点击`File - New - Project...`创建iOS项目，选择`MonkeyApp`。
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170811-162050.png)
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520951543386.png)
+
+然后填写Product Name，对于非越狱设备可以不用管Target App，如果是越狱设备的话可以在Target App填写目标App的名字或者bundle id，工具将会自动使用[frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump)提取ipa文件，如下所示:
+
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520951668347.png)
+
+另外`/opt/MonkeyDev/bin/dump.py`里面可以指定ip、port以及password。
 
 创建完成之后，你会得到一个这样的工程:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170811-162125.png)
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520951770129.png)
 
 这里我创建的项目名字就是`MonkeyApp`，所以下面对应的都是`MonkeyApp`，你自己创建的由你的项目名字而定!
 
@@ -20,11 +26,13 @@
 
 还支持theos logtweak的写法！ 直接写在`MonkeyAppDylib.xm`文件文件即可。
 
+`LLDBTools`这个是用于LLDB调试的代码，比如`po pviews()`。
+
 `AntiAntiDebug`这个里面是反反调试的代码。
 
 `fishhook`这个是自动集成的fishhook模块。
 
-下面Framewroks已经自动集成了`Reveal.framework`和`Cycript.framework`。
+下面Framewroks已经自动集成了`Reveal.framework`和`Cycript.framework`，如果选择Release编译的话是不会集成的。
 
 ## 拖入编译
 我准备了一个砸壳了的ipa文件，然后我右键项目里面的TargetApp文件夹Show in Finder，把ipa文件拖入下面的位置(当然app文件夹也可以的):
