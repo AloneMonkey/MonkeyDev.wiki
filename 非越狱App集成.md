@@ -71,13 +71,24 @@ Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dep
 
 `MonkeyApp`不拖入App或者ipa的情况下，会有一个默认的App，以供读者自己测试，样子大概是这个样子····
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874626958.png)
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520952133766.png)
 
 你可以自己修改`MonkeyAppDylib.m`里面的代码，这个是笔者针对`Demo`写的例子啦，另外注意的是MonkeyApp里面都是ARC，所以网上很多MRC的写法是有问题的，多多参考笔者的例子: https://github.com/AloneMonkey/WeChatPod
 
 ```
 CHDeclareClass(CustomViewController)
-CHOptimizedMethod(0, self, NSString*, CustomViewController,getMyName){
+
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wstrict-prototypes"
+
+//add new method
+CHDeclareMethod1(void, CustomViewController, newMethod, NSString*, output){
+    NSLog(@"This is a new method : %@", output);
+}
+
+#pragma clang diagnostic pop
+
+CHOptimizedMethod0(self, NSString*, CustomViewController,getMyName){
     //get origin value
     NSString* originName = CHSuper(0, CustomViewController, getMyName);
     
@@ -88,13 +99,27 @@ CHOptimizedMethod(0, self, NSString*, CustomViewController,getMyName){
     
     NSLog(@"password is %@",password);
     
+    [self newMethod:@"output"];
+    
+    //set new property
+    self.newProperty = @"newProperty";
+    
+    NSLog(@"newProperty : %@", self.newProperty);
+    
     //change the value
     return @"AloneMonkey";
     
 }
+
+//add new property
+CHPropertyRetainNonatomic(CustomViewController, NSString*, newProperty, setNewProperty);
+
 CHConstructor{
     CHLoadLateClass(CustomViewController);
-    CHClassHook(0, CustomViewController, getMyName);
+    CHClassHook0(CustomViewController, getMyName);
+    
+    CHHook0(CustomViewController, newProperty);
+    CHHook1(CustomViewController, setNewProperty);
 }
 ```
 
