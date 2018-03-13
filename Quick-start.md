@@ -19,17 +19,6 @@ Build Settings:
 
 see:[配置说明](https://github.com/AloneMonkey/MonkeyDev/wiki/配置说明)
 
-default value:
-ip: `localhost`
-port: `22`
-
-The Bash profile file also can export variable, `~/.zshrc` or ` ~/.bash_profile` or others.
-
-```
-export MonkeyDevDeviceIP=
-export MonkeyDevDevicePort=
-```
-
 Compile: 
 
 `Commonand + B`
