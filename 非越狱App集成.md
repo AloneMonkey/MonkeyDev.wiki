@@ -10,7 +10,7 @@
 
 ![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520951543386.png)
 
-然后填写Product Name，对于非越狱设备可以不用管Target App，如果是越狱设备的话可以在Target App填写目标App的名字或者bundle id，工具将会自动使用[frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump)提取ipa文件，如下所示:
+然后填写Product Name，对于非越狱设备可以不用管Target App，如果是越狱设备的话可以在Target App填写目标App的名字或者bundle id，工具将会自动使用[frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump)提取ipa文件(注意:要先按frida-ios-dump repo的README配置好环境！)，如下所示:
 
 ![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520951668347.png)
 
