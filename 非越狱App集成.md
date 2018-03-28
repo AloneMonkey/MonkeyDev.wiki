@@ -39,7 +39,7 @@
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874017189.png)
 
-`put ipa or app here`这个文件不要删除，最新支持直接拖到Xcode项目TargetApp下面。
+最新支持直接拖到Xcode项目TargetApp下面。
 
 Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dependencies`增加需要注入的动态库即可。如下:
 
