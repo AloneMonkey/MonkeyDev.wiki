@@ -163,15 +163,17 @@ CHConstructor{
 
 ## 增加自己的库
 
-emmm。。。。。
+首先将需要注入的dylib或者framework按下面的方式拷贝到frameworks目录下:
 
-动态库的话，把你的`*.framework`文件拷贝到`/opt/MonkeyDev/Frameworks`目录下面，然后在下图的位置add进去，emmm。。。。就可以了。
+![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20180328-155346.png)
+
+然后在下图的位置add进去，emmm。。。。就可以了。
 
 ![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874870474.png)
 
 静态库的话，直接增加到上面，指定`search path`就可以了，和正常开发没啥区别。。。
 
-不要把静态库拷贝到`/opt/MonkeyDev/Frameworks`目录！！！！
+注意动态库本身的install_path，可以通过`install_name_tool -id`修改其为`@executable_path/Frameworks/xxxxx`
 
 ## 集成Frida
 
