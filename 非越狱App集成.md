@@ -175,6 +175,52 @@ CHConstructor{
 
 注意动态库本身的install_path，可以通过`install_name_tool -id`修改其为`@executable_path/Frameworks/xxxxx`
 
+## 集成网络cy脚本
+
+通过配置CycriptConfig.plist可以导入从网络下载的cy脚本，比如通过如下的配置:
+
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1524239271670.png)
+
+运行之后在终端通过@import导入即可使用网络下载的脚本功能，@import md 后面的md就是上面文件中配置的key，value就是脚本文件的url:
+
+```
+➜  cycript_0.9.594 ./cycript -r 192.168.2.248:6666
+cy# @import md
+{constants:{APPID:@"com.alonemonkey.TestCycript",APPPATH:@"/var/containers/Bundle/Application/FF940D03-A857-4BBC-A01A-23585A86F76E/TestCycript.app",APPHOME:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405",APPDOC:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405/Documents",APPLIBRARY:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405/Library",APPCACHE:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405/Library/Caches"},pviews:function (){return UIApp.keyWindow.recursiveDescription().toString()},pvcs:function (){return UIWindow.keyWindow().rootViewController._printHierarchy().toString()},rp:function (t){var e;e=""+t.toString();while(t.nextResponder){e+="\n"+t.nextResponder.toString();t=t.nextResponder}return e},pactions:function (r){var e,t,n,i;i="";n=r.allTargets.allObjects();for(e=0;e<n.length;e++){t=objc_msgSend(r,"actionsForTarget:forControlEvent:",n[e],0);i+=n[e]+" "+objc_msgSend(t,"componentsJoinedByString:",Instance.box(","))}return i}}
+cy# APPID
+@"com.alonemonkey.TestCycript"
+cy# pviews()
+`<UIWindow: 0x105313b60; frame = (0 0; 375 667); autoresize = W+H; gestureRecognizers = <NSArray: 0x1c425bae0>; layer = <UIWindowLayer: 0x1c40394e0>>
+   | <UIView: 0x1053205d0; frame = (0 0; 375 667); autoresize = W+H; layer = <CALayer: 0x1c403bd80>>
+   |    | <UILabel: 0x10531e7d0; frame = (102.5 45; 170 40); text = 'AloneMonkey'; opaque = NO; autoresize = RM+BM; userInteractionEnabled = NO; layer = <_UILabelLayer: 0x1c408c0d0>>
+   |    | <UILabel: 0x1053207b0; frame = (97.5 110; 180 40); text = 'You are the best!!!'; opaque = NO; autoresize = RM+BM; userInteractionEnabled = NO; layer = <_UILabelLayer: 0x1c408e150>>
+   |    | <UITextView: 0x105836000; frame = (26 230; 343 427); text = '/opt/MonkeyDev/bin/md
+
+- ...'; clipsToBounds = YES; autoresize = RM+BM; gestureRecognizers = <NSArray: 0x1c0058fc0>; layer = <CALayer: 0x1c002f1a0>; contentOffset: {0, 0}; contentSize: {343, 317}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    | <<_UITextContainerView: 0x105318060; frame = (0 0; 343 317); layer = <__UITextTiledLayer: 0x1c40c42f0>> minSize = {0, 0}, maxSize = {1.7976931348623157e+308, 1.7976931348623157e+308}, textContainer = <NSTextContainer: 0x1c0105fa0 size = (343.000000,inf); widthTracksTextView = YES; heightTracksTextView = NO>; exclusionPaths = 0x1c40025e0; lineBreakMode = 0>
+   |    |    |    | <__UITileLayer: 0x1c0240780> (layer)
+   |    |    |    | <__UITileLayer: 0x1c0240720> (layer)
+   |    |    |    | <__UITileLayer: 0x1c0240a20> (layer)
+   |    |    | <UIImageView: 0x105322260; frame = (3 421.5; 337 2.5); alpha = 0; opaque = NO; autoresize = TM; userInteractionEnabled = NO; layer = <CALayer: 0x1c403c620>>
+   |    |    | <UIImageView: 0x105322490; frame = (337.5 380; 2.5 44); alpha = 0; opaque = NO; autoresize = LM; userInteractionEnabled = NO; layer = <CALayer: 0x1c403c6e0>>
+   |    | <UIButton: 0x1053163b0; frame = (127.5 175; 120 30); opaque = NO; autoresize = RM+BM; layer = <CALayer: 0x1c4039aa0>>
+   |    |    | <UIButtonLabel: 0x10540fcf0; frame = (2 6; 116.5 18); text = 'ShowChangeLog'; opaque = NO; userInteractionEnabled = NO; layer = <_UILabelLayer: 0x1c0087b70>>
+   |    | <_UILayoutGuide: 0x105320fa0; frame = (0 0; 0 20); hidden = YES; layer = <CALayer: 0x1c403bfe0>>
+   |    | <_UILayoutGuide: 0x1053213a0; frame = (0 667; 0 0); hidden = YES; layer = <CALayer: 0x1c403bee0>>`
+cy# pvcs()
+"<CustomViewController 0x1053133f0>, state: appeared, view: <UIView 0x1053205d0>"
+cy# pactions(#0x1053163b0)
+"<CustomViewController: 0x1053133f0> showChangeLog:"
+cy# rp(#0x1053163b0)
+`<UIButton: 0x1053163b0; frame = (127.5 175; 120 30); opaque = NO; autoresize = RM+BM; layer = <CALayer: 0x1c4039aa0>>
+<UIView: 0x1053205d0; frame = (0 0; 375 667); autoresize = W+H; layer = <CALayer: 0x1c403bd80>>
+<CustomViewController: 0x1053133f0>
+<UIWindow: 0x105313b60; frame = (0 0; 375 667); autoresize = W+H; gestureRecognizers = <NSArray: 0x1c425bae0>; layer = <UIWindowLayer: 0x1c40394e0>>
+<UIApplication: 0x105406120>
+<AppDelegate: 0x1c002b1a0>`
+cy# ?exit
+```
+
 ## 集成Frida
 
 由于Frida的动态库太大了就没有默认集成在MonkeyDev，但是自己集成起来也是非常简单的就两步:
