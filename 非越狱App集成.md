@@ -18,21 +18,21 @@
 
 创建完成之后，你会得到一个这样的工程:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520951770129.png)
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/monkeyapp.png)
 
 这里我创建的项目名字就是`MonkeyApp`，所以下面对应的都是`MonkeyApp`，你自己创建的由你的项目名字而定!
 
-`MonkeyAppDylib`这个是将被注入目标App的动态库，你自己要hook的代码可以在`MonkeyAppDylib.m`文件里面写，我在里面写了一些Demo代码，支持OC runtime的HOOK，C函数的fishhook。
+`MonkeyAppDylib`这个是将被注入目标App的动态库，你自己要hook的代码可以在`MonkeyAppDylib.m`文件里面写，我在里面写了一些Demo代码，支持OC runtime的HOOK，C函数的fishhook。还支持theos logtweak的写法！ 直接写在`MonkeyAppDylib.xm`文件文件即可。
 
-还支持theos logtweak的写法！ 直接写在`MonkeyAppDylib.xm`文件文件即可。
+`Config` 这个是cycript的一些脚本下载以及methodtrace配置代码。
 
-`LLDBTools`这个是用于LLDB调试的代码，比如`po pviews()`。
+`LLDBTools` 这个是用于LLDB调试的代码，比如`po pviews()`。
 
-`AntiAntiDebug`这个里面是反反调试的代码。
+`AntiAntiDebug` 这个里面是反反调试的代码。
 
-`fishhook`这个是自动集成的fishhook模块。
+`fishhook` 这个是自动集成的fishhook模块。
 
-下面Framewroks已经自动集成了`Reveal.framework`和`Cycript.framework`，如果选择Release编译的话是不会集成的。
+下面Framewroks已经自动集成了`Reveal.framework`和`libcycript.dylib`，如果选择Release编译的话是不会集成的。
 
 ## 拖入编译
 我准备了一个砸壳了的ipa文件，然后我右键项目里面的TargetApp文件夹Show in Finder，把ipa文件拖入下面的位置(当然app文件夹也可以的):
@@ -140,12 +140,11 @@ CHConstructor{
 
 ## 方法跟踪日志
 
-增加对方法跟踪的日志打印，代替烦人的logify.pl，只需配置一下即可，在新建项目中找到MethodTraceConfig.plist，配置项目如下:
+增加对方法跟踪的日志打印，代替烦人的logify.pl，只需配置一下即可，在新建项目中找到MD
+* ENABLE: 设置为YES开启方法跟踪，默认为NO。
+* CLASS_LIST: 设置需要跟踪的类或指定的方法，如果是对整个类进行跟踪只用写类名，对类里面特定的方法需要在加一个Array数组加上方法名，参考默认的写法。
 
-* ENABLE_METHODTRACE: 设置为YES开启方法跟踪，默认为NO。
-* TARGET_CLASS_LIST: 设置需要跟踪的类或指定的方法，如果是对整个类进行跟踪只用写类名，对类里面特定的方法需要在加一个Array数组加上方法名，参考默认的写法。
-
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170906-141512.png)
+![](http://7xtdl4.com1.z0.glb.clouddn.com/methodtraceconfig.png)
 
 主要代码来自qhd的[ANYMethodLog](https://github.com/qhd/ANYMethodLog)。
 
@@ -179,7 +178,7 @@ CHConstructor{
 
 通过配置CycriptConfig.plist可以导入从网络下载的cy脚本，比如通过如下的配置:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1524239271670.png)
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/methodtraceconfig.png)
 
 运行之后在终端通过@import导入即可使用网络下载的脚本功能，@import md 后面的md就是上面文件中配置的key，value就是脚本文件的url:
 
