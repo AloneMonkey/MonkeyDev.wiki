@@ -1,6 +1,6 @@
 ### Welcome to the MonkeyDev wiki!
 
-This is a Tool for Jailbreak and Non-jailbreak developer.
+This is a tool for Jailbreak and Non-jailbreak developer.
 
 If you have a jailbreak device, you can use it to write a `CaptainHook Tweak`、`Logos Tweak` or `Command-line Tool`。
 
