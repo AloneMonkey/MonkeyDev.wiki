@@ -37,9 +37,9 @@
 ## 拖入编译
 我准备了一个砸壳了的ipa文件，然后我右键项目里面的TargetApp文件夹Show in Finder，把ipa文件拖入下面的位置(当然app文件夹也可以的):
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874017189.png)
+![](http://7xtdl4.com1.z0.glb.clouddn.com/putipa.png)
 
-最新支持直接拖到Xcode项目TargetApp下面。
+或者支持直接将文件拖到Xcode项目TargetApp下面。
 
 Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dependencies`增加需要注入的动态库即可。如下:
 
