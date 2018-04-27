@@ -1,6 +1,6 @@
 **选真机编译运行！**
 
-## 准备好砸壳的ipa或者app(在越狱设备可以不用)
+## 准备好砸壳的ipa或者app
 
 第一步是准备好砸壳的ipa或者app，可以从某助手下载越狱应用(下载的也有没砸壳的QAQ)。
 
@@ -32,7 +32,7 @@
 
 `fishhook` 这个是自动集成的fishhook模块。
 
-下面Framewroks已经自动集成了`Reveal.framework`和`libcycript.dylib`，如果选择Release编译的话是不会集成的。
+下面Framewroks已经自动集成了`RevealServer.framework`和`libcycript.dylib`，如果选择Release编译的话是不会集成的。
 
 ## 拖入编译
 我准备了一个砸壳了的ipa文件，然后我右键项目里面的TargetApp文件夹Show in Finder，把ipa文件拖入下面的位置(当然app文件夹也可以的):
