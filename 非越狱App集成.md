@@ -184,7 +184,6 @@ CHConstructor{
 
 ```
 ➜  cycript_0.9.594 ./cycript -r 192.168.2.248:6666
-{constants:{APPID:@"com.alonemonkey.TestCycript",APPPATH:@"/var/containers/Bundle/Application/FF940D03-A857-4BBC-A01A-23585A86F76E/TestCycript.app",APPHOME:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405",APPDOC:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405/Documents",APPLIBRARY:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405/Library",APPCACHE:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405/Library/Caches"},pviews:function (){return UIApp.keyWindow.recursiveDescription().toString()},pvcs:function (){return UIWindow.keyWindow().rootViewController._printHierarchy().toString()},rp:function (t){var e;e=""+t.toString();while(t.nextResponder){e+="\n"+t.nextResponder.toString();t=t.nextResponder}return e},pactions:function (r){var e,t,n,i;i="";n=r.allTargets.allObjects();for(e=0;e<n.length;e++){t=objc_msgSend(r,"actionsForTarget:forControlEvent:",n[e],0);i+=n[e]+" "+objc_msgSend(t,"componentsJoinedByString:",Instance.box(","))}return i}}
 cy# APPID
 @"com.alonemonkey.TestCycript"
 cy# pviews()
