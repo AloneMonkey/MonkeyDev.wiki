@@ -152,7 +152,7 @@ CHConstructor{
 
 本工具会默认集成`Reveal.framework`和`Cycript.framework`,em…..
 
-集成的`Reveal.framework`是最新版本的，所以你可能需要最新的`Reveal`，否则使用自己的`Reveal.framework`替换掉`/opt/MonkeyDev/frameworks`下面的`Reveal.framework`。
+集成的`RevealServer.framework`是最新版本的，所以你可能需要最新的`Reveal`，否则使用自己的`RevealServer.framework`替换掉`/opt/MonkeyDev/frameworks`下面的`RevealServer.framework`。
 
 `Cycript.framework`在`/opt/MonkeyDev/Librarys`目录下面。
 
