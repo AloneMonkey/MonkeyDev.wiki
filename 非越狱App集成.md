@@ -150,15 +150,11 @@ CHConstructor{
 
 ## 默认集成的库
 
-本工具会默认集成`Reveal.framework`和`Cycript.framework`,em…..
+本工具会默认集成`RevealServer.framework`和`libcycript.dylib`,em…..
 
 集成的`RevealServer.framework`是最新版本的，所以你可能需要最新的`Reveal`，否则使用自己的`RevealServer.framework`替换掉`/opt/MonkeyDev/frameworks`下面的`RevealServer.framework`。
 
-`Cycript.framework`在`/opt/MonkeyDev/Librarys`目录下面。
-
-可以在如下位置删除掉默认集成的库:
-
-![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874870474.png)
+使用Release编译生成将不会集成reveal和cycript。
 
 ## 增加自己的库
 
@@ -178,13 +174,15 @@ CHConstructor{
 
 通过配置CycriptConfig.plist可以导入从网络下载的cy脚本，比如通过如下的配置:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/methodtraceconfig.png)
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/mdconfig02.png)
 
-运行之后在终端通过@import导入即可使用网络下载的脚本功能，@import md 后面的md就是上面文件中配置的key，value就是脚本文件的url:
+`LoadAtLaunch`表示是否在cycript -r 连接的时候默认加载脚本，默认加载的脚本就不用再@import xxx导入，可以直接使用。如果不是默认加载的脚本就需要@import xxx导入，xxx就是图中的key，比如@import md。
 
-```
+`priority`表示加载的优先级，数字越小优先级越高，比如某些脚本需要依赖其它脚本就需要调整优先级，让被依赖的脚本先加载。
+
+`content`和`url` 脚本可以直接写到`content`里面也可以是网络的`url`，会自动下载下来。
+
 ➜  cycript_0.9.594 ./cycript -r 192.168.2.248:6666
-cy# @import md
 {constants:{APPID:@"com.alonemonkey.TestCycript",APPPATH:@"/var/containers/Bundle/Application/FF940D03-A857-4BBC-A01A-23585A86F76E/TestCycript.app",APPHOME:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405",APPDOC:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405/Documents",APPLIBRARY:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405/Library",APPCACHE:@"/var/mobile/Containers/Data/Application/DADEBC7F-6472-40F3-8C1E-4383C4843405/Library/Caches"},pviews:function (){return UIApp.keyWindow.recursiveDescription().toString()},pvcs:function (){return UIWindow.keyWindow().rootViewController._printHierarchy().toString()},rp:function (t){var e;e=""+t.toString();while(t.nextResponder){e+="\n"+t.nextResponder.toString();t=t.nextResponder}return e},pactions:function (r){var e,t,n,i;i="";n=r.allTargets.allObjects();for(e=0;e<n.length;e++){t=objc_msgSend(r,"actionsForTarget:forControlEvent:",n[e],0);i+=n[e]+" "+objc_msgSend(t,"componentsJoinedByString:",Instance.box(","))}return i}}
 cy# APPID
 @"com.alonemonkey.TestCycript"
