@@ -18,7 +18,7 @@
 
 创建完成之后，你会得到一个这样的工程:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/monkeyapp.png)
+![image](http://7xtdl4.com1.z0.glb.clouddn.com/monkeyapp02.png)
 
 这里我创建的项目名字就是`MonkeyApp`，所以下面对应的都是`MonkeyApp`，你自己创建的由你的项目名字而定!
 
@@ -32,7 +32,7 @@
 
 `fishhook` 这个是自动集成的fishhook模块。
 
-下面Framewroks已经自动集成了`RevealServer.framework`和`libcycript.dylib`，如果选择Release编译的话是不会集成的。
+创建的项目已经自动集成了`RevealServer.framework`和`libcycript.dylib`，如果选择Release编译的话是不会集成的。
 
 ## 拖入编译
 我准备了一个砸壳了的ipa文件，然后我右键项目里面的TargetApp文件夹Show in Finder，把ipa文件拖入下面的位置(当然app文件夹也可以的):
