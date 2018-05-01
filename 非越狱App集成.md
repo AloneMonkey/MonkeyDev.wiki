@@ -176,7 +176,7 @@ CHConstructor{
 
 ![image](http://7xtdl4.com1.z0.glb.clouddn.com/mdconfig02.png)
 
-`LoadAtLaunch`表示是否在cycript -r 连接的时候默认加载脚本，默认加载的脚本就不用再@import xxx导入，可以直接使用。如果不是默认加载的脚本就需要@import xxx导入，xxx就是图中的key，比如@import md。
+`LoadAtLaunch`表示是否在启动的时候的时候默认加载脚本，默认加载的脚本就不用再@import xxx导入，可以直接使用。如果不是默认加载的脚本就需要@import xxx导入，xxx就是图中的key，比如@import md。
 
 `priority`表示加载的优先级，数字越小优先级越高，比如某些脚本需要依赖其它脚本就需要调整优先级，让被依赖的脚本先加载。
 
