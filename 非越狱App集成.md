@@ -220,6 +220,12 @@ cy# ?exit
 
 ## 集成Frida
 
+如果自己集成第三方现成SDK的库也是一样的步骤，不过需要注意修改`install path`:
+
+```
+nstall_name_tool -id @executable_path/Frameworks/xxxx.dylib xxxx.dylib
+```
+
 由于Frida的动态库太大了就没有默认集成在MonkeyDev，但是自己集成起来也是非常简单的就两步:
 
 1. 从[FridaGadget.dylib](https://build.frida.re/frida/ios/lib/FridaGadget.dylib)下载动态库增加到App最后的Copy Files里面:
