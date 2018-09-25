@@ -250,7 +250,7 @@ upadte: 更新增加资源方式，直接往MonkeyApp里面增加资源即可，
 
 ## 更改名字和bundleid
 
-如果需要更改重签应用的显示名字和bundle id可以在Xcode设置即可，想使用原来的bundle id进行重签，bundle id填写aaa即可。
+如果需要更改重签应用的显示名字和bundle id可以在Xcode设置即可，想使用原来的bundle id进行重签，设置build settings里面的MONKEYDEV_DEFAULT_BUNDLEID为YES。
 
 ![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1516102997766.png)
 
