@@ -148,6 +148,8 @@ CHConstructor{
 
 主要代码来自qhd的[ANYMethodLog](https://github.com/qhd/ANYMethodLog)。
 
+新版已经迁移到[OCMethodTrace](https://github.com/omxcodec/OCMethodTrace)，请到项目主页查看相关用法。
+
 ## 默认集成的库
 
 本工具会默认集成`RevealServer.framework`和`libcycript.dylib`,em…..
