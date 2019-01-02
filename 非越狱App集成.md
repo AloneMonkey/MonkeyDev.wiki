@@ -8,17 +8,17 @@
 
 点击`File - New - Project...`创建iOS项目，选择`MonkeyApp`。
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520951543386.png)
+![image](http://img.cdn.blogfshare.com/script_1520951543386.png)
 
 然后填写Product Name，对于非越狱设备可以不用管Target App，如果是越狱设备的话可以在Target App填写目标App的名字或者bundle id，工具将会自动使用[frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump)提取ipa文件(注意:要先按frida-ios-dump repo的README配置好环境！)，如下所示:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520951668347.png)
+![image](http://img.cdn.blogfshare.com/script_1520951668347.png)
 
 另外`/opt/MonkeyDev/bin/dump.py`里面可以指定ip、port以及password。
 
 创建完成之后，你会得到一个这样的工程:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/monkeyapp02.png)
+![image](http://img.cdn.blogfshare.com/monkeyapp02.png)
 
 这里我创建的项目名字就是`MonkeyApp`，所以下面对应的都是`MonkeyApp`，你自己创建的由你的项目名字而定!
 
@@ -37,21 +37,21 @@
 ## 拖入编译
 我准备了一个砸壳了的ipa文件，然后我右键项目里面的TargetApp文件夹Show in Finder，把ipa文件拖入下面的位置(当然app文件夹也可以的):
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/putipa.png)
+![](http://img.cdn.blogfshare.com/putipa.png)
 
 或者支持直接将文件拖到Xcode项目TargetApp下面。
 
 Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dependencies`增加需要注入的动态库即可。如下:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170726-142910.png)
+![](http://img.cdn.blogfshare.com/WX20170726-142910.png)
 
 然后编译运行，打开电脑的`Reveal`，就可以看到界面了:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874140165.png)
+![](http://img.cdn.blogfshare.com/script_1499874140165.png)
 
 从[Cycript](http://www.cycript.org/)下载SDK，然后进去SDK目录运行如下命令，`Cycript`查看界面也没有问题:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874354169.png)
+![](http://img.cdn.blogfshare.com/script_1499874354169.png)
 
 这里Cycript默认端口是`6666`。
 
@@ -61,17 +61,17 @@ Xcode 8需要另外指定一下依赖，选择`Build Phases`，点击`Target Dep
 
 在`MonkeyAppDylib.m`文件中写了自己的代码之后就可以直接下断点调试，效果如下:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499876622854.png)
+![](http://img.cdn.blogfshare.com/script_1499876622854.png)
 
 `MonkeyAppDylib.xm`文件也支持动态调试，在文件左侧点击下断点即可，第一次由于后缀Xcode不识别，下的断点不会显示出来，但是断点是生效的！在右侧将文件类型改成Object C++ 重新打开文件或重启Xcode，效果如下:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170811-163403.png)
+![](http://img.cdn.blogfshare.com/WX20170811-163403.png)
 
 ## Demo App
 
 `MonkeyApp`不拖入App或者ipa的情况下，会有一个默认的App，以供读者自己测试，样子大概是这个样子····
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1520952133766.png)
+![image](http://img.cdn.blogfshare.com/script_1520952133766.png)
 
 你可以自己修改`MonkeyAppDylib.m`里面的代码，这个是笔者针对`Demo`写的例子啦，另外注意的是MonkeyApp里面都是ARC，所以网上很多MRC的写法是有问题的，多多参考笔者的例子: https://github.com/AloneMonkey/WeChatPod
 
@@ -126,11 +126,11 @@ CHConstructor{
 ## class-dump
 工程已集成class-dump导出可执行文件OC头文件的功能，可在build settings最下面开启该功能。
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1501338682847.png)
+![image](http://img.cdn.blogfshare.com/script_1501338682847.png)
 
 开启后build会自动进行class-dump的操作，然后会在项目的目录下生成一个头文件的文件夹:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1501338850485.png)
+![image](http://img.cdn.blogfshare.com/script_1501338850485.png)
 
 ## restore-symbol
 一般应用发布后调试堆栈是没有符号信息的，由于OC语言的特性，需要保存类名和方法名，所以可以根据具体方法的地址填写到符号表中还原符号表。
@@ -144,7 +144,7 @@ CHConstructor{
 * ENABLE: 设置为YES开启方法跟踪，默认为NO。
 * CLASS_LIST: 设置需要跟踪的类或指定的方法，如果是对整个类进行跟踪只用写类名，对类里面特定的方法需要在加一个Array数组加上方法名，参考默认的写法。
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/methodtraceconfig.png)
+![](http://img.cdn.blogfshare.com/methodtraceconfig.png)
 
 主要代码来自qhd的[ANYMethodLog](https://github.com/qhd/ANYMethodLog)。
 
@@ -162,11 +162,11 @@ CHConstructor{
 
 首先将需要注入的dylib或者framework按下面的方式拷贝到frameworks目录下:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20180328-155346.png)
+![](http://img.cdn.blogfshare.com/WX20180328-155346.png)
 
 然后在下图的位置add进去，emmm。。。。就可以了。
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/script_1499874870474.png)
+![](http://img.cdn.blogfshare.com/script_1499874870474.png)
 
 静态库的话，直接增加到上面，指定`search path`就可以了，和正常开发没啥区别。。。
 
@@ -176,7 +176,7 @@ CHConstructor{
 
 通过配置CycriptConfig.plist可以导入从网络下载的cy脚本，比如通过如下的配置:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/mdconfig02.png)
+![image](http://img.cdn.blogfshare.com/mdconfig02.png)
 
 `LoadAtLaunch`表示是否在启动的时候的时候默认加载脚本，默认加载的脚本就不用再@import xxx导入，可以直接使用。如果不是默认加载的脚本就需要@import xxx导入，xxx就是图中的key，比如@import md。
 
@@ -232,11 +232,11 @@ install_name_tool -id @executable_path/Frameworks/xxxx.dylib xxxx.dylib
 
 1. 从[FridaGadget.dylib](https://build.frida.re/frida/ios/lib/FridaGadget.dylib)下载动态库增加到App最后的Copy Files里面:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1505924584169.png)
+![image](http://img.cdn.blogfshare.com/script_1505924584169.png)
 
 2. 将FridaGadget.dylib链接到MonkeyDev注入动态库的依赖里面:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1505924661079.png)
+![image](http://img.cdn.blogfshare.com/script_1505924661079.png)
 
 启动日志有: `Frida: Listening on 127.0.0.1 TCP port 27042` 就是集成成功。
 
@@ -244,17 +244,17 @@ install_name_tool -id @executable_path/Frameworks/xxxx.dylib xxxx.dylib
 
 把你需要嵌入的Bundle资源和storyboard拷贝到这个目录就可以了哦~
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170717-163142.png)
+![](http://img.cdn.blogfshare.com/WX20170717-163142.png)
 
 upadte: 更新增加资源方式，直接往MonkeyApp里面增加资源即可，比如新建test.plist文件选择MonkeyApp的Target，保证要增加的资源在如下列表中:
 
-![](http://7xtdl4.com1.z0.glb.clouddn.com/WX20170906-140842.png)
+![](http://img.cdn.blogfshare.com/WX20170906-140842.png)
 
 ## 更改名字和bundleid
 
 如果需要更改重签应用的显示名字和bundle id可以在Xcode设置即可，想使用原来的bundle id进行重签，设置build settings里面的MONKEYDEV_DEFAULT_BUNDLEID为YES。
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1516102997766.png)
+![image](http://img.cdn.blogfshare.com/script_1516102997766.png)
 
 ## 生成IPA
 运行之后在源代码的LatestBuild目录双击createIPA.command即可生成IPA文件。
