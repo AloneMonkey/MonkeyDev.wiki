@@ -2,11 +2,11 @@ MonkeyDev现已支持给Mac应用写插件啦！！！
 
 1. 首先新建工程在MacOS模块最下面选择MonkeyAppMac:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1502381918955.png)
+![image](http://img.cdn.blogfshare.com/script_1502381918955.png)
 
 2. 将需要注入的目标文件拖入TargetApp文件夹:
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1502382008577.png)
+![image](http://img.cdn.blogfshare.com/script_1502382008577.png)
 
 3. Command + B 运行目标文件，将会自动注入dylib，默认实现了QQ防撤回的功能:
 
@@ -33,11 +33,11 @@ static void __attribute__((constructor)) initialize(void) {
 
 4. 启动完成之后，点击"Debug -> Attach to Process"选择刚刚运行起来的QQ进程。
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1502382324737.png)
+![image](http://img.cdn.blogfshare.com/script_1502382324737.png)
 
 然后在`new_QQMessageRevokeEngine_handleRecallNotify_isOnline`这个方法下一个断点，撤回一条消息，即可断下来看到堆栈。
 
-![image](http://7xtdl4.com1.z0.glb.clouddn.com/script_1502382487670.png)
+![image](http://img.cdn.blogfshare.com/script_1502382487670.png)
 
 注意: 本工具暂时还不支持本身有反调试的应用，比如百度网盘，如要调试可以使用[AntiAntiDebug](https://github.com/AloneMonkey/AntiAntiDebug)脚本启动时反反调试。
 
