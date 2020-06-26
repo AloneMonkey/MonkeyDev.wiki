@@ -7,7 +7,7 @@ If you have a jailbreak device, you can use it to write a `CaptainHook Tweak`、
 If you don't have a jailbreak device, you can create a `MonkeyApp` project to debug and hook 
 third-party application.
 
-![image](http://img.cdn.blogfshare.com/script_1520948223728.png)
+![image](https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/home.png)
 
 Let's start!!!
 
