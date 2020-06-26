@@ -7,7 +7,7 @@ A: 同一个工程在放不同的应用，要先`Product - Clean`一下，快捷
 Q: 编译提示找不到到libxxxDylib.dylib
 
 A: 先指定一下依赖，选择`Build Phases`，点击`Target Dependencies`增加需要注入的动态库即可。如下:
-![](http://img.cdn.blogfshare.com/WX20170726-142910.png)
+![](https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/WX20170726-142910.png)
 
 如果已加依赖，切换到动态库单独编译，应该是有错误没解决的。
 
@@ -41,7 +41,7 @@ Q: 支持Bundle资源和storyboard吗？
 
 A: 当然支持！ 把你需要嵌入的Bundle资源和storyboard拷贝到这个目录就可以了哦~
 
-![](http://img.cdn.blogfshare.com/WX20170717-163142.png)
+![](https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/WX20170717-163142.png)
 
 ### seven
 Q: CaptainHook Tweak项目安装出现错误 MS:Error: failure to check xxx.dylib

@@ -5,11 +5,11 @@
 ## 创建工程
 MonkeyDev本身提供了创建Pod的项目，点击"File -> New -> Project"，在iOS的最下面选择MonkeyPod创建新的项目如下:
 
-![image](http://img.cdn.blogfshare.com/script_1501592402370.png)
+![image](https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/script_1501592402370.png)
 
 创建出来的项目目录结构如下所示:
 
-![image](http://img.cdn.blogfshare.com/WX20170908-203650.png)
+![image](https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/WX20170908-203650.png)
 
 可以将你通过CaptainHook编写代码直接拷贝过来即可，其中有一个"xxxx.podspec"的文件就是用来上传CocoaPods的，右键点击显示在Finder，然后使用终端定位到"xxxx.podspec"文件的目录，将其拖到项目的根目录下并从项目中移除并输入`pod lib lint`进行本地验证。
 
@@ -176,7 +176,7 @@ Pod installation complete! There is 1 dependency from the Podfile and 1 total po
 ```
 打开工程后发现pod已经成功集成！运行项目也会断在集成的pod代码上面！
 
-![image](http://img.cdn.blogfshare.com/script_1501594823649.png)
+![image](https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/script_1501594823649.png)
 
 ## MonkeyApp和MonkeyPod结合使用
 
@@ -184,15 +184,15 @@ Pod installation complete! There is 1 dependency from the Podfile and 1 total po
 
 首先新建一个MonkeyApp工程，然后新建一个MonkeyPod工程，然后把MonkeyPod工程拖到MonkeyApp工程，如图:
 
-![image](http://img.cdn.blogfshare.com/script_1501599620053.png)
+![image](https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/script_1501599620053.png)
 
 然后找到MonkeyApp的Target增加依赖，并Embed Librarys里面增加MonkeyPod:
 
-![image](http://img.cdn.blogfshare.com/script_1501599713451.png)
+![image](https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/script_1501599713451.png)
 
 最后在MonkeyApp的动态库里面链接MonkeyPod:
 
-![image](http://img.cdn.blogfshare.com/script_1501599769928.png)
+![image](https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/script_1501599769928.png)
 
 运行就可以将MonkeyPod注入到MonkeyApp边写Pod边写插件！！！
 

@@ -31,7 +31,7 @@ end
 2. 直接从XX助手下载的越狱应用，不需要进行(1)的修改，直接运行！
 
 # 运行效果
-<p align="center"><img width="300px" height="600px" src="http://img.cdn.blogfshare.com/script_1500909967471.png"/><p>
+<p align="center"><img width="300px" height="600px" src="https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/script_1500909967471.png"/><p>
 
 # 非越狱插件Pod化
 既然支持Pod，当然也支持将自己的插件传到Pod上，然后通过pod安装，简直就是一个非越狱平台的插件商店啊！！！
@@ -61,7 +61,7 @@ CHConstructor{
 
 因为`MonkeyDevPod`这个库也是修改屏幕显示的返回字符串为`MonkeyDevPod`，运行即可看到效果。
 
-<p align="center"><img width="300px" height="600px" src="http://img.cdn.blogfshare.com/script_1501002055117.png"/><p>
+<p align="center"><img width="300px" height="600px" src="https://raw.githubusercontent.com/wiki/AloneMonkey/MonkeyDev/images/script_1501002055117.png"/><p>
 
 
 ## 欢迎大家往我的私有CocoaPods仓库提交自己非越狱插件哦~~  
